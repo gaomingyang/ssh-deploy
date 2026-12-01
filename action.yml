@@ -1,4 +1,4 @@
-name: "SSH Github Action"
+name: "SSH Deploy Github Action"
 description: "Set up ssh in the github workflow"
 author: "gaomingyangcn@gmail.com"
 
@@ -7,21 +7,18 @@ inputs:
     description: "server alias name"
     required: false
     default: "server"
-  SSH_USER:
-    description: "ssh user"
-    required: true
   SSH_HOST:
     description: "ssh host"
+    required: true
+  SSH_USER:
+    description: "ssh user"
     required: true
   SSH_PORT:
     description: "ssh port"
     required: false
     default: "22"
-  # SSH_PASSWORD:
-  #   description: "ssh password,稍后，目前都用key"
-  #   required: false
-  SSH_KEY:
-    description: "ssh key string"
+  SSH_PRIVATE_KEY:
+    description: "ssh private key"
     required: true
 
 outputs:
